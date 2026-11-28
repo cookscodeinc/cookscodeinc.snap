@@ -167,9 +167,8 @@ MAJOR := major
 MINOR := minor
 PATCH := patch
 # --------------------------------------------------
-# 📜 Changelog generation (antsichaut + antsibull-changelog)
+# 📜 Changelog generation (antsibull-changelog)
 # --------------------------------------------------
-ANTSICHAUT := $(ACTIVATE) && antsichaut
 ANTSIBULL_CHANGELOG := $(ACTIVATE) && antsibull-changelog
 # --------------------------------------------------
 # 🐙 Github Tools (git, gh)
@@ -206,7 +205,7 @@ AUTODOC_FIX := sed -i 's|yaml.load(yaml_file)|yaml.load(yaml_file, Loader=yaml.S
 	format-fix ruff-lint-check ruff-lint-fix toml-lint-check yaml-lint-check \
 	ansible-lint-check lint-check lint-fix spellcheck typecheck test sphinx \
 	autodocs-front-matter autodoc jekyll readme build-docs jekyll-serve run-docs \
-	bump-version-patch changelog git-init git-release galaxy-build galaxy-install \
+	bump-version-patch changelog changelog-lint update-changelog changelog-release git-init git-release galaxy-build galaxy-install \
 	galaxy-publish clean version help
 # --------------------------------------------------
 # Default: run lint, typecheck, tests, and docs
@@ -403,30 +402,30 @@ bump-version-patch:
 	$(AT)$(BUMPVERSION) $(PATCH)
 	$(AT)echo "✅ $(GALAXY_PACKAGE_NAME) version update complete!"
 # --------------------------------------------------
-# 📜 Changelog generation (antsichaut + antsibull-changelog)
+# 📜 Changelog generation (antsibull-changelog)
 # --------------------------------------------------
-# Run antsichaut, relying on the environment variable GITHUB_TOKEN being present
-# when the shell command executes.
-# --------------------------------------------------
-# Note: Run as part of pre-commit.  No manual run needed.
-changelog:
+# Record a release explicitly; do not consume fragments during ordinary CI.
+# Use CHANGELOG_UPDATE_EXISTING=1 only for an unpublished version.
+CHANGELOG_UPDATE_EXISTING ?= 0
+ifeq ($(CHANGELOG_UPDATE_EXISTING),1)
+CHANGELOG_RELEASE_ARGS := --update-existing
+endif
+
+changelog-lint:
+	$(AT)$(ANTSIBULL_CHANGELOG) lint
+
+changelog: changelog-lint
 	$(AT)echo "📜 $(GALAXY_PACKAGE_NAME) Changelog Generation..."
-	$(AT)$(ANTSIBULL_CHANGELOG) release
+	$(AT)$(ANTSIBULL_CHANGELOG) release --version $(GALAXY_VERSION) $(CHANGELOG_RELEASE_ARGS)
+	$(AT)$(ANTSIBULL_CHANGELOG) generate
 	$(AT)echo "✅ Finished Changelog Release!"
 
+# Render the recorded history without consuming pending fragments.
 update-changelog:
-	$(AT)echo "📜 $(GALAXY_PACKAGE_NAME) Changelog Fragment Generation..."
-	$(AT)$(ANTSICHAUT) \
-  		--github_token $(GITHUB_TOKEN) \
-  		--repository $(GITHUB_REPO) \
-		--since_version $(PREVIOUS_VERSION) \
-		--to_version $(CURRENT_VERSION) \
-	$(AT)echo "✅ Finished Changelog Fragment Generation..."
-
-changelog-release: update-changelog
-	$(AT)echo Finalize the release (e.g., generate the final RST/MD file)
 	$(AT)$(ANTSIBULL_CHANGELOG) generate
-	$(AT)echo "✅ Finished Changelog Update for Release"
+
+changelog-release: changelog
+
 # --------------------------------------------------
 # 🐙 Github Commands (git)
 # --------------------------------------------------
@@ -536,6 +535,9 @@ help:
 	$(AT)echo "  make readme                 Uses Jekyll $(JEKYLL_DIR)/README.md for readme generation"
 	$(AT)echo "  make build-docs             Build Sphinx + Autodoc + Jekyll documentation + readme"
 	$(AT)echo "  make run-docs               Serve Jekyll site locally"
+	$(AT)echo "  make changelog-lint        Validate pending changelog fragments"
+	$(AT)echo "  make changelog             Record the current version and generate release notes"
+	$(AT)echo "  make update-changelog      Regenerate notes from recorded history"
 	$(AT)echo "  make galaxy-build           Build Ansible Galaxy collection"
 	$(AT)echo "  make galaxy-install         Install local Galaxy build"
 	$(AT)echo "  make galaxy-publish         Publish collection to Ansible Galaxy"

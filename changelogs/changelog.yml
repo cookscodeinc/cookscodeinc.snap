@@ -4,13 +4,16 @@ releases:
   1.0.0:
     changes:
       breaking_changes:
-        - Detail any changes that break backward compatibility.
-      major_changes:
-        - A major feature change description.
+        - Use the cookscodeinc.snap namespace for new collection installations
+          and update fully qualified role names. The legacy collection remains available.
       minor_changes:
-        - A minor bug fix or improvement.
+        - Migrate repository ownership and documentation to Cook's Code, Inc.
+        - Retain the existing jcook3701.pkgs and jcook3701.utils dependencies.
+      bugfixes:
+        - Correct Snap package manager role references in the code and htop roles.
       release_summary: This is the initial release of the jcook3701.snap collection.
         Ansible installer for snap packages.
     fragments:
       - initial_release_summary.yml
+      - pr-4.yml
     release_date: "2026-02-23"
