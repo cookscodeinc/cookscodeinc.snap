@@ -13,4 +13,4 @@
 
     - name: Install htop
       ansible.builtin.include_role:
-        name: jcook3701.snap.htop
+        name: cookscodeinc.snap.htop

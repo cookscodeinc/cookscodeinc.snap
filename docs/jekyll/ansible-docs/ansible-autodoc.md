@@ -2,7 +2,7 @@
 title: ansible-autodoc
 layout: default
 nav_order: 1
-parent: jcook3701.snap
+parent: cookscodeinc.snap
 ---
 #  jcook3701.snap
 

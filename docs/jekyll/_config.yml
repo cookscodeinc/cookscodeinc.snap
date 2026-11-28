@@ -2,6 +2,7 @@
 ---
 title: "snap"
 author: "Jared W. Cook"
+company: "Cook's Code, Inc."
 version: "1.0.0"
 license: "AGPL-3.0-or-later"
 copyright: "Copyright (c) 2025-2026, Jared W. Cook"
@@ -10,13 +11,14 @@ description: "Ansible installer for snap packages."
 remote_theme: "just-the-docs/just-the-docs@v0.11.0"
 ga_tracking: "G-C7PWLWSHB9"
 
-repo_url: "https://github.com/jcook3701/jcook3701.snap"
-repo_blob: "https://github.com/jcook3701/jcook3701.snap/blob/master"
-github_io_url: "https://jcook3701.github.io/jcook3701.snap"
-repository: "jcook3701/jcook3701.snap"
+repo_url: "https://github.com/cookscodeinc/cookscodeinc.snap"
+repo_blob: "https://github.com/cookscodeinc/cookscodeinc.snap/blob/main"
+github_io_url: "https://cookscodeinc.github.io/cookscodeinc.snap"
+repository: "cookscodeinc/cookscodeinc.snap"
 
 # Specifies the site's subpath for correct URL generation
-baseurl: "/jcook3701.snap"
+url: "https://cookscodeinc.github.io"
+baseurl: "/cookscodeinc.snap"
 
 collections:
   manual:
@@ -50,6 +52,7 @@ plugins:
 # Author Remote User Accounts
 # twitter_username: ""
 github_username: "jcook3701"
+github_org: "cookscodeinc"
 linkedin_usercode: "jared-cook-b3585a114"
 buymeacoffee_username: "jcook3701"
 
@@ -88,7 +91,7 @@ heading_anchors: true
 # Aux links for the upper right navigation
 aux_links:
   "snap on GitHub":
-    - "//github.com/jcook3701/jcook3701.snap"
+    - "//github.com/cookscodeinc/cookscodeinc.snap"
 
 # Makes Aux links open in a new tab. Default is false
 aux_links_new_tab: false
@@ -104,7 +107,7 @@ back_to_top_text: "Back to top"
 
 footer_content: >-
   Copyright (c) 2025-2026, Jared W. Cook. Distributed by an
-  <a href="https://github.com/jcook3701/jcook3701.snap/blob/master/LICENSE.md">
+  <a href="https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/LICENSE.md">
       AGPL-3.0-or-later license.
   </a>
   <a href=""></a>
@@ -121,9 +124,9 @@ gh_edit_link: true
 gh_edit_link_text: "Edit this page on GitHub"
 # the github URL for your repo
 gh_edit_repository: >-
-  https://github.com/jcook3701/jcook3701.snap
+  https://github.com/cookscodeinc/cookscodeinc.snap
 # the branch that your docs is served from
-gh_edit_branch: "master"
+gh_edit_branch: "main"
 # the source that your files originate from
 gh_edit_source: docs
 # "tree" or "edit" if you want the user to jump into the editor immediately
