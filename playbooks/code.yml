@@ -13,4 +13,4 @@
 
     - name: Install vscode
       ansible.builtin.include_role:
-        name: jcook3701.snap.code
+        name: cookscodeinc.snap.code

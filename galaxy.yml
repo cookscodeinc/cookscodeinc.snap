@@ -1,4 +1,4 @@
-# galaxy.yml for jcook3701.snap
+# galaxy.yml for cookscodeinc.snap
 #
 # SPDX-FileCopyrightText: Jared W. Cook
 # SPDX-License-Identifier: AGPL-3.0-or-later
@@ -16,7 +16,7 @@
 # You should have received a copy of the GNU Affero General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 ---
-namespace: "jcook3701"
+namespace: "cookscodeinc"
 name: "snap"
 version: "1.0.0"
 authors:
@@ -62,11 +62,11 @@ build_ignore:
   - "Makefile"
 
 repository: >-
-  https://github.com/jcook3701/jcook3701.snap
+  https://github.com/cookscodeinc/cookscodeinc.snap
 documentation: >-
-  https://github.com/jcook3701/jcook3701.snap/blob/master/README.md
+  https://cookscodeinc.github.io/cookscodeinc.snap
 homepage: >-
-  https://github.com/jcook3701/jcook3701.snap
+  https://github.com/cookscodeinc/cookscodeinc.snap
 issues: >-
-  https://github.com/jcook3701/jcook3701.snap/issues
+  https://github.com/cookscodeinc/cookscodeinc.snap/issues
 ...

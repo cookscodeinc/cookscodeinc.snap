@@ -1,4 +1,4 @@
-# ./changelogs/config.yaml for jcook3701.snap
+# ./changelogs/config.yaml for cookscodeinc.snap
 #
 # SPDX-FileCopyrightText: Jared W. Cook
 # SPDX-License-Identifier: AGPL-3.0-or-later
@@ -49,7 +49,7 @@ sections:
   - Bugfixes
 - - known_issues
   - Known Issues
-title: "jcook3701 snap"
+title: "cookscodeinc snap"
 trivial_section_name: trivial
 use_fqcn: true
 vcs: auto

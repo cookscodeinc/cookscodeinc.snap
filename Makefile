@@ -1,4 +1,4 @@
-# Makefile for jcook3701.snap
+# Makefile for cookscodeinc.snap
 #
 # SPDX-FileCopyrightText: Jared W. Cook
 # SPDX-License-Identifier: AGPL-3.0-or-later
@@ -59,7 +59,7 @@ endef
 # --------------------------------------------------
 # ⚙️ Build Settings
 # --------------------------------------------------
-GALAXY_NAMESPACE := jcook3701
+GALAXY_NAMESPACE := cookscodeinc
 GALAXY_COLLECTION := snap
 GALAXY_PACKAGE_NAME = $(GALAXY_NAMESPACE).$(GALAXY_COLLECTION)
 GALAXY_AUTHOR := Jared W. Cook
@@ -69,8 +69,8 @@ GALAXY_PATH := $(PROJECT_ROOT)
 # --------------------------------------------------
 # 🐙 Github Build Settings
 # --------------------------------------------------
-GITHUB_USER := "jcook3701"
-GITHUB_REPO = $(GITHUB_USER)/$(PACKAGE_NAME)
+GITHUB_USER := "cookscodeinc"
+GITHUB_REPO = $(GITHUB_USER)/$(GALAXY_PACKAGE_NAME)
 # --------------------------------------------------
 # 📁 Build Directories
 # --------------------------------------------------
