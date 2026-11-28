@@ -1,6 +1,6 @@
-============================
-jcook3701 snap Release Notes
-============================
+===============================
+cookscodeinc snap Release Notes
+===============================
 
 .. contents:: Topics
 
