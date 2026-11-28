@@ -1,6 +1,6 @@
 # {{ site.title }}
 
-[![License](https://img.shields.io/github/license/{{ site.github_username }}{{ site.baseurl }})](LICENSE.md)
+[![License](https://img.shields.io/github/license/{{ site.repository }})](LICENSE.md)
 
 **Author:** {{ site.author }}  
 **Version:** {{ site.version }}  
@@ -26,6 +26,12 @@
 <!-- NOTE: On this page all links need to be from site.github_io_url and not jinja2 links -->
 
 ## 🌱 Getting Started
+
+Install the collection from Ansible Galaxy:
+
+```bash
+ansible-galaxy collection install cookscodeinc.snap
+```
 
 * [Requirements]({{ site.github_io_url }}/manual/setup-guide/requirements)
 * [Installation guide]({{ site.github_io_url }}/manual/introduction/installation-guide)  
