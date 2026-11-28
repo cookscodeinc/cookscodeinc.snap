@@ -1,6 +1,6 @@
-# cla.yml for jcook3701.snap
+# cla.yml for cookscodeinc.snap
 #
-# SPDX-FileCopyrightText: Copyright (c) 2025-2026, Jared Cook
+# SPDX-FileCopyrightText: Copyright (c) 2025-2026, Jared W. Cook
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # This program is free software: you can redistribute it and/or modify
@@ -49,7 +49,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           path-to-signatures: "cla/v1/signatures.json"
-          path-to-document: "https://jcook3701.github.io/jcook3701.snap/manual/developer-resources/cla"
+          path-to-document: "https://cookscodeinc.github.io/cookscodeinc.snap/manual/developer-resources/cla"
           # branch should not be protected
           branch: "main" # Should match the branch that github pages are hosted from.
           allowlist: "jcook3701,github-actions[bot],dependabot[bot],bot*"
