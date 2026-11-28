@@ -3,9 +3,9 @@
 ---
 - name: Ensure snapd is installed and running
   ansible.builtin.include_role:
-    name: jcook3701.utils.snap
+    name: jcook3701.pkgs.snap
 
-- name: Install Visual Studio Htop via Snap
+- name: Install Htop via Snap
   community.general.snap:
     name: htop
     classic: true
