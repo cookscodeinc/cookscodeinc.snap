@@ -1,6 +1,6 @@
-# pyproject.toml for jcook3701.snap
+# pyproject.toml for cookscodeinc.snap
 #
-# SPDX-FileCopyrightText: Jared Cook
+# SPDX-FileCopyrightText: Jared W. Cook
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # This program is free software: you can redistribute it and/or modify
@@ -20,11 +20,11 @@ requires = ["setuptools>=80.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "jcook3701.snap"
+name = "cookscodeinc.snap"
 version = "1.0.0"
 description = "Ansible installer for snap packages."
 authors = [
-    { name="Jared Cook", email="jcook3701+github@gmail.com" }
+    { name="Jared W. Cook", email="jcook3701+github@gmail.com" }
 ]
 readme = "./README.md"
 license = "AGPL-3.0-or-later"
@@ -44,9 +44,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jcook3701/jcook3701.snap"
-Repository = "https://github.com/jcook3701/jcook3701.snap"
-Documentation = "https://github.com/jcook3701/jcook3701.snap/docs/jekyll"
+Homepage = "https://github.com/cookscodeinc/cookscodeinc.snap"
+Repository = "https://github.com/cookscodeinc/cookscodeinc.snap"
+Documentation = "https://cookscodeinc.github.io/cookscodeinc.snap"
 
 [project.optional-dependencies]
 dev = [
