@@ -1,6 +1,6 @@
 <!--
   Auto-generated file. Do not edit directly.
-  Edit /home/user/projects/jcook3701.snap/docs/jekyll/README.md instead.
+  Edit /home/user/projects/cookscodeinc/cookscodeinc.snap/docs/jekyll/README.md instead.
   Run ```make readme``` to regenerate this file
 -->
 <h1 id="snap">snap</h1>
