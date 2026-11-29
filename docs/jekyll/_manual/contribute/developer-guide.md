@@ -72,11 +72,15 @@ $ make typecheck
 $ make test
 ```
 
-### 🚀 Release (git tag)
+### Local release preparation
 
 ```shell
 $ make release
 ```
+
+This prepares the collection locally without publishing. See the
+[collection development guide](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/docs/development.md)
+for live development and version-aware automated Galaxy publication.
 
 ### ❓ Build Help
 
