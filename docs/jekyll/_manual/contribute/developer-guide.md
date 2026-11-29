@@ -1,9 +1,12 @@
 ---
-layout: default
-title: Developer Guide
-nav_order: 1
-parent: Contribute
+layout: "default"
+title: "Developer Guide"
+description: "Set up a contributor development workflow."
+author: "Jared W. Cook"
+nav_order: 3
+parent: "Contribute"
 ---
+
 
 ## Developer guide
 
@@ -11,7 +14,7 @@ This guide helps you get started developing snap.
 
 ## Development Strategy
 
-All Makefile commands are used in __ci/cd__ to ensure that if they pass locally they should also pass once pushed to github.  
+All Makefile commands are used in __ci/cd__ to ensure that if they pass locally they should also pass once pushed to github.
 
 ### 🐍️ Build environment (.venv)
 

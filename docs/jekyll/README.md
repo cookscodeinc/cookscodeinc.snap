@@ -1,59 +1,50 @@
-# {{ site.title }}
+# snap
 
-[![License](https://img.shields.io/github/license/{{ site.repository }})](LICENSE.md)
+[![License](https://img.shields.io/github/license/cookscodeinc/cookscodeinc.snap)](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/LICENSE.md)
+[![Deploy website](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/jekyll-gh-pages.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/jekyll-gh-pages.yml)
 
-**Author:** {{ site.author }}  
-**Version:** {{ site.version }}  
+**Author:** Jared W. Cook
+**Version:** 1.0.0
+**Website:** [https://cookscodeinc.github.io/cookscodeinc.snap](https://cookscodeinc.github.io/cookscodeinc.snap)
 
 ## Overview
 
-{{ site.description }}  
+Ansible installer for snap packages.
 
-***
+## Getting started
 
-🛠️ **CI/CD Check List:**
-
-* ![dependency-check]({{ site.repo_url }}/actions/workflows/dependency-check.yml/badge.svg)
-* ![format-check]({{ site.repo_url }}/actions/workflows/format-check.yml/badge.svg)
-* ![lint-check]({{ site.repo_url }}/actions/workflows/lint-check.yml/badge.svg)
-* ![security-audit]({{ site.repo_url }}/actions/workflows/security-audit.yml/badge.svg)
-* ![spellcheck]({{ site.repo_url }}/actions/workflows/spellcheck.yml/badge.svg)
-* ![tests]({{ site.repo_url }}/actions/workflows/tests.yml/badge.svg)
-* ![typecheck]({{ site.repo_url }}/actions/workflows/typecheck.yml/badge.svg)
-
-***
-<!-- NOTE: This page is currently included in _copy_without_render which is why there are no raw or endraw tags. And no calls to {{ cookiecutter.etc }}. -->
-<!-- NOTE: On this page all links need to be from site.github_io_url and not jinja2 links -->
-
-## 🌱 Getting Started
-
-Install the collection from Ansible Galaxy:
+Install the collection from Ansible Galaxy once the new namespace is published:
 
 ```bash
 ansible-galaxy collection install cookscodeinc.snap
 ```
 
-* [Requirements]({{ site.github_io_url }}/manual/setup-guide/requirements)
-* [Installation guide]({{ site.github_io_url }}/manual/introduction/installation-guide)  
+- [Requirements](https://cookscodeinc.github.io/cookscodeinc.snap/manual/setup-guide/requirements)
+- [Installation guide](https://cookscodeinc.github.io/cookscodeinc.snap/manual/introduction/installation-guide)
 
-## 📚 Documentation
+## CI/CD checks
 
-The {{ site.title }} documentation is available at [docs]({{ site.github_io_url }}).  
+- [![dependency-check](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/dependency-check.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/dependency-check.yml)
+- [![format-check](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/format-check.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/format-check.yml)
+- [![lint-check](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/lint-check.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/lint-check.yml)
+- [![security-audit](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/security-audit.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/security-audit.yml)
+- [![spellcheck](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/spellcheck.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/spellcheck.yml)
+- [![tests](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/tests.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/tests.yml)
+- [![typecheck](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/typecheck.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/typecheck.yml)
 
-## 🤝 Contributing
+## Documentation
 
-If you're interested in contributing to the {{ site.title }} project:  
-* Start by reading the [contributing guide]({{ site.github_io_url }}/manual/developer-resources/contribute).  
-* Learn how to setup your local environment, in our [developer guide]({{ site.github_io_url }}/manual/contribute/developer-guide).  
-* Look through our [style guide]({{ site.github_io_url }}/manual/contribute/style-guides/index).  
+The complete snap documentation is available on the [project website](https://cookscodeinc.github.io/cookscodeinc.snap).
 
-## 🍹 Authors Notes
 
-## ⚖️ License
+## Contributing
 
-{{ site.copyright }}  
+Issues and pull requests are welcome in the [GitHub repository](https://github.com/cookscodeinc/cookscodeinc.snap).
 
-This project is licensed under the **{{ site.license }} License**.  
-See the [LICENSE]({{ site.repo_blob }}/LICENSE.md) file for the full license text.  
+## License
 
-SPDX-License-Identifier: {{ site.license }}  
+Copyright (c) 2025-2026, Jared W. Cook
+
+This project is licensed under the **AGPL-3.0-or-later License**. See the [LICENSE](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/LICENSE.md) file for the full license text.
+
+SPDX-License-Identifier: AGPL-3.0-or-later
