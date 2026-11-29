@@ -410,7 +410,7 @@ ruff-lint-fix: ## An extremely fast Python linter and code formatter, written in
 
 tomllint-check: ## Linting and validation for TOML configuration files.
 	$(AT)echo "Running 🔍 Running Tomllint on project configuration..."
-	$(AT)find "$(PROJECT_ROOT)" -name '*.toml' ! -path "$(VENV_DIR)/*" -print0 | xargs -0 -r -n 1 $(TOMLLINT)
+	$(AT)$(ACTIVATE) && find "$(PROJECT_ROOT)" -name '*.toml' ! -path "$(VENV_DIR)/*" -print0 | xargs -0 -r -n 1 $(TOMLLINT)
 	$(AT)echo "✅ Finished linting check of toml files with Tomllint!"
 
 yamllint-check: ## A linter for YAML files that checks for syntax validity and style.
