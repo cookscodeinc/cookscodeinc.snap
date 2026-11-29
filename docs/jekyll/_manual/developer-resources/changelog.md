@@ -6,14 +6,20 @@ parent: Developer Resources
 
 # Changelog workflow
 
-Merged pull requests targeting `develop` create one YAML fragment in
-`changelogs/fragments/`. Labels and conventional PR titles determine the
-section. Use the `skip-changelog` label for changes that should not appear in
-release notes. A repeated run does not create a duplicate fragment.
+Include a new YAML fragment under `changelogs/fragments/` in each feature
+pull request targeting `develop`. Use a unique descriptive filename and the
+appropriate Antsibull category. For example:
 
-To add or improve a release note before merging, include a fragment in your
-feature branch using a unique descriptive filename. A pull request can use the
-skip label if its note is already supplied manually.
+```yaml
+---
+bugfixes:
+  - Correct the package installation check.
+```
+
+The read-only changelog check validates fragments before merge. Maintainers
+may apply the `skip-changelog` label to changes that need no release note.
+Promotion pull requests to `main` reuse the existing fragments and do not
+require another note. No workflow commits directly to protected branches.
 
 Before publishing a new version, synchronize the integration branch, set the
 intended version using the existing version workflow, then run:

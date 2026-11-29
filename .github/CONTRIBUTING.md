@@ -45,7 +45,7 @@ An issue that is about a real bug is closed as soon as the fix is committed.
 ### Reporting Security Issues
 
 If you find a security issue, please act responsibly and report it not in the public issue tracker, but directly to us, so we can fix it before it can be exploited.
-Please send the related information to [jcook3701's email](mailto:jcook3701+jcook3701.snap@gmail.com?subject=Report:%20Security%20Vulnerability).
+Please send the related information to [jcook3701's email](mailto:jcook3701+cookscodeinc.snap@gmail.com?subject=Report:%20Security%20Vulnerability).
 
 ### Usage of Labels
 
@@ -81,10 +81,18 @@ There are three important things to know:
 
 ## Contributor License Agreement (CLA)
 
-Due to legal reasons, contributors will be asked to accept a [CLA](https://cookscodeinc.github.io/cookscodeinc.snap/manual/developer-resources/cla) before they submit the first pull request to this project, this happens in an automated fashion during the submission process.  We use a derivative of the [ASF Contributor Agreements](https://www.apache.org/licenses/contributor-agreements.html) as can be found below.
+Contributors must read and accept the [CLA V2.0](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/cla/v2/agreement.md) before merge. When prompted by CLA Assistant, post this exact comment on the pull request:
 
-* [ICLA](https://www.apache.org/licenses/icla.pdf)
-* [CCLA](https://www.apache.org/licenses/cla-corporate.pdf).
+```text
+I have read the cookscodeinc.snap CLA v2.0 and I hereby sign the CLA
+```
+
+The signing comment and signature record are public. Review the [CLA Privacy Policy](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/cla/v2/privacy.md) before signing. If you need a corporate contributor agreement, contact the maintainers. This agreement is adapted from the [ASF Contributor Agreements](https://www.apache.org/licenses/contributor-agreements.html), not an agreement with the Apache Software Foundation.
+Project-controlled automation accounts act only on behalf of the Project. Their exemption from automated CLA signing does not exempt third-party contributors or confer independent rights under the CLA.
+
+Maintainers must provision the `cla-signatures` branch before accepting pull requests. Create it from the published default branch, preserving any existing signature files. Protect it against deletion and force-pushes without requiring pull requests or CI, so the CLA workflow can append signatures. Require pull requests, current branches, CI and CLA checks on the default and integration branches. Do not grant a general automation bypass.
+
+The CLA action checks up to 100 commits per pull request. Larger pull requests must be split, and every commit must have an associated GitHub author. If signing succeeds but the original check remains failed, a maintainer must rerun the original CLA workflow check.
 
 ### Contribution Content Guidelines
 
