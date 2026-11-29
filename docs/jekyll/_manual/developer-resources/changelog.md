@@ -37,5 +37,6 @@ Never update an already published version.
 `make update-changelog` regenerates release notes from the recorded history
 without consuming pending fragments. The main branch workflow validates the
 fragments and checks the generated notes against the committed files; it does
-not publish or commit release changes. GitHub and Galaxy releases remain
-explicit operator actions.
+not publish or commit release changes. The separate Galaxy publishing
+workflow publishes only an unpublished, finalized version when the
+repository variable GALAXY_AUTO_PUBLISH is enabled.
