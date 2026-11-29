@@ -21,4 +21,4 @@ releases:
       - local-development.yml
       - pr-4.yml
       - template-refresh.yml
-    release_date: '2026-11-29'
+    release_date: "2026-11-29"
