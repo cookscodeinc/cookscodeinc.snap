@@ -3,67 +3,53 @@
   Edit /home/jcook/Documents/git_repo/cookscodeinc/cookscodeinc.snap/docs/jekyll/README.md instead.
   Run ```make readme``` to regenerate this file
 -->
-<h1 id="snap">snap</h1>
+# snap
 
-<p><a href="LICENSE.md"><img src="https://img.shields.io/github/license/cookscodeinc/cookscodeinc.snap" alt="License" /></a></p>
+[![License](https://img.shields.io/github/license/cookscodeinc/cookscodeinc.snap)](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/LICENSE.md)
+[![Deploy website](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/jekyll-gh-pages.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/jekyll-gh-pages.yml)
 
-<p><strong>Author:</strong> Jared W. Cook<br />
-<strong>Version:</strong> 1.0.0</p>
+**Author:** Jared W. Cook
+**Version:** 1.0.0
+**Website:** [https://cookscodeinc.github.io/cookscodeinc.snap](https://cookscodeinc.github.io/cookscodeinc.snap)
 
-<h2 id="overview">Overview</h2>
+## Overview
 
-<p>Ansible installer for snap packages.</p>
+Ansible installer for snap packages.
 
-<hr />
+## Getting started
 
-<p>🛠️ <strong>CI/CD Check List:</strong></p>
+Install the collection from Ansible Galaxy once the new namespace is published:
 
-<ul>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/dependency-check.yml/badge.svg" alt="dependency-check" /></li>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/format-check.yml/badge.svg" alt="format-check" /></li>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/lint-check.yml/badge.svg" alt="lint-check" /></li>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/security-audit.yml/badge.svg" alt="security-audit" /></li>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/spellcheck.yml/badge.svg" alt="spellcheck" /></li>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/tests.yml/badge.svg" alt="tests" /></li>
-  <li><img src="https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/typecheck.yml/badge.svg" alt="typecheck" /></li>
-</ul>
+```bash
+ansible-galaxy collection install cookscodeinc.snap
+```
 
-<hr />
-<!-- NOTE: This page is currently included in _copy_without_render which is why there are no raw or endraw tags. And no calls to . -->
-<!-- NOTE: On this page all links need to be from site.github_io_url and not jinja2 links -->
+- [Requirements](https://cookscodeinc.github.io/cookscodeinc.snap/manual/setup-guide/requirements)
+- [Installation guide](https://cookscodeinc.github.io/cookscodeinc.snap/manual/introduction/installation-guide)
 
-<h2 id="-getting-started">🌱 Getting Started</h2>
+## CI/CD checks
 
-<p>Install the collection from Ansible Galaxy:</p>
+- [![dependency-check](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/dependency-check.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/dependency-check.yml)
+- [![format-check](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/format-check.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/format-check.yml)
+- [![lint-check](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/lint-check.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/lint-check.yml)
+- [![security-audit](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/security-audit.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/security-audit.yml)
+- [![spellcheck](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/spellcheck.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/spellcheck.yml)
+- [![tests](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/tests.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/tests.yml)
+- [![typecheck](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/typecheck.yml/badge.svg)](https://github.com/cookscodeinc/cookscodeinc.snap/actions/workflows/typecheck.yml)
 
-<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ansible-galaxy collection <span class="nb">install </span>cookscodeinc.snap
-</code></pre></div></div>
+## Documentation
 
-<ul>
-  <li><a href="https://cookscodeinc.github.io/cookscodeinc.snap/manual/setup-guide/requirements">Requirements</a></li>
-  <li><a href="https://cookscodeinc.github.io/cookscodeinc.snap/manual/introduction/installation-guide">Installation guide</a></li>
-</ul>
+The complete snap documentation is available on the [project website](https://cookscodeinc.github.io/cookscodeinc.snap).
 
-<h2 id="-documentation">📚 Documentation</h2>
 
-<p>The snap documentation is available at <a href="https://cookscodeinc.github.io/cookscodeinc.snap">docs</a>.</p>
+## Contributing
 
-<h2 id="-contributing">🤝 Contributing</h2>
+Issues and pull requests are welcome in the [GitHub repository](https://github.com/cookscodeinc/cookscodeinc.snap).
 
-<p>If you’re interested in contributing to the snap project:</p>
-<ul>
-  <li>Start by reading the <a href="https://cookscodeinc.github.io/cookscodeinc.snap/manual/developer-resources/contribute">contributing guide</a>.</li>
-  <li>Learn how to setup your local environment, in our <a href="https://cookscodeinc.github.io/cookscodeinc.snap/manual/contribute/developer-guide">developer guide</a>.</li>
-  <li>Look through our <a href="https://cookscodeinc.github.io/cookscodeinc.snap/manual/contribute/style-guides/index">style guide</a>.</li>
-</ul>
+## License
 
-<h2 id="-authors-notes">🍹 Authors Notes</h2>
+Copyright (c) 2025-2026, Jared W. Cook
 
-<h2 id="️-license">⚖️ License</h2>
+This project is licensed under the **AGPL-3.0-or-later License**. See the [LICENSE](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/LICENSE.md) file for the full license text.
 
-<p>Copyright (c) 2025-2026, Jared W. Cook</p>
-
-<p>This project is licensed under the <strong>AGPL-3.0-or-later License</strong>.<br />
-See the <a href="https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/LICENSE.md">LICENSE</a> file for the full license text.</p>
-
-<p>SPDX-License-Identifier: AGPL-3.0-or-later</p>
+SPDX-License-Identifier: AGPL-3.0-or-later
