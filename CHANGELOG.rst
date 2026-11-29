@@ -12,17 +12,18 @@ Release Summary
 
 This is the initial release of the jcook3701.snap collection. Ansible installer for snap packages.
 
-Major Changes
--------------
-
-- A major feature change description.
-
 Minor Changes
 -------------
 
-- A minor bug fix or improvement.
+- Migrate repository ownership and documentation to Cook's Code, Inc.
+- Retain the existing jcook3701.pkgs and jcook3701.utils dependencies.
 
 Breaking Changes / Porting Guide
 --------------------------------
 
-- Detail any changes that break backward compatibility.
+- Use the cookscodeinc.snap namespace for new collection installations and update fully qualified role names. The legacy collection remains available.
+
+Bugfixes
+--------
+
+- Correct Snap package manager role references in the code and htop roles.
