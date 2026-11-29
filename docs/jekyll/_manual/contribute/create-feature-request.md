@@ -1,9 +1,12 @@
 ---
-layout: default
-title: Create a feature request
+layout: "default"
+title: "Create a Feature Request"
+description: "Propose a clear, actionable project enhancement."
+author: "Jared W. Cook"
 nav_order: 1
-parent: Contribute
+parent: "Contribute"
 ---
+
 ## Create a feature request
 
 Feature requests help us understand what you need from snap. This document guides you through writing effective feature requests that help maintainers understand your needs and prioritize improvements.
