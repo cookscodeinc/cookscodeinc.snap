@@ -34,8 +34,8 @@ tags:
   - infrastructure
 
 dependencies:
-  jcook3701.pkgs: ">=1.0.0"
-  jcook3701.utils: ">=1.0.0"
+  cookscodeinc.pkgs: ">=1.0.0"
+  cookscodeinc.utils: ">=1.0.0"
   community.general: ">=12.0.0"
 
 build_ignore:
