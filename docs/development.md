@@ -49,7 +49,22 @@ manual dispatch on main check the declared Galaxy version. Existing
 versions are skipped. An unpublished version must have matching metadata,
 finalized release notes and no pending YAML fragments. The workflow builds,
 validates and test-installs the artifact before uploading through the
-native Galaxy CLI. It does not commit, tag or create GitHub releases.
+native Galaxy CLI. The Galaxy publishing job does not commit, tag or create
+GitHub releases.
+
+For public GitHub repositories, optionally set the repository Actions variable
+GH_RELEASE_AUTO_PUBLISH to true alongside GALAXY_AUTO_PUBLISH.
+The second release job uses the built-in GitHub token to mirror the exact
+published Galaxy archive and its SHA-256 checksum to GitHub Releases. It
+verifies the archive against the approved main commit before creating a
+version tag and release. Existing releases and tags are never overwritten.
+Retries verify existing assets or safely resume a missing GitHub release;
+a source or tag mismatch stops publication. No separate package registry,
+personal GitHub token or Actions artifact storage is required.
+
+Snap already has a published 1.0.0 archive. Keep GH_RELEASE_AUTO_PUBLISH
+disabled until a new release is explicitly prepared; the historical archive
+must not be mirrored from changed source. Existing Galaxy versions are skipped.
 
 Publish jobs are serialized; finish one publication before promoting the
 next version because GitHub may replace an older queued job. Retry failures
