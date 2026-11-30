@@ -1,0 +1,4 @@
+---
+minor_changes:
+  - Use the cookscodeinc package and utilities dependencies for Snap roles.
+  - Add verified GitHub release mirroring for future collection publications.

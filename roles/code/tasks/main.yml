@@ -8,7 +8,7 @@
 
 - name: Ensure snapd is installed and running
   ansible.builtin.include_role:
-    name: jcook3701.pkgs.snap
+    name: cookscodeinc.pkgs.snap
 
 - name: Install Visual Studio Code via Snap
   community.general.snap:
