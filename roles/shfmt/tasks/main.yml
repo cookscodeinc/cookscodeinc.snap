@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: Copyright © 2026, Jared W. Cook
+# SPDX-License-Identifier: AGPL-3.0-or-later
+---
+- name: Display shfmt Snap configuration
+  ansible.builtin.debug:
+    msg: "{{ shfmt_state }}"
+  when: shfmt_debug | bool
+
+- name: Ensure snapd is installed and running
+  ansible.builtin.include_role:
+    name: cookscodeinc.pkgs.snap
+
+- name: Manage shfmt via Snap
+  community.general.snap:
+    name: "shfmt"
+    channel: "latest/stable"
+    classic: false
+    state: "{{ shfmt_state | default('present') }}"
