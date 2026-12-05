@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: Copyright © 2026, Jared W. Cook
+# SPDX-License-Identifier: AGPL-3.0-or-later
+---
+- name: Display jq Snap configuration
+  ansible.builtin.debug:
+    msg: "{{ jq_state }}"
+  when: jq_debug | bool
+
+- name: Ensure snapd is installed and running
+  ansible.builtin.include_role:
+    name: cookscodeinc.pkgs.snap
+
+- name: Manage jq via Snap
+  community.general.snap:
+    name: "jq"
+    channel: "latest/stable"
+    classic: false
+    state: "{{ jq_state | default('present') }}"
