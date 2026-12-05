@@ -1,0 +1,25 @@
+# SPDX-FileCopyrightText: Copyright © 2026, Jared W. Cook
+# SPDX-License-Identifier: AGPL-3.0-or-later
+---
+- name: Display LSD Snap configuration
+  ansible.builtin.debug:
+    msg: "{{ lsd_state }}"
+  when: lsd_debug | bool
+
+- name: Require explicit consent for the legacy LSD Snap
+  ansible.builtin.assert:
+    that:
+      - lsd_allow_legacy | bool
+    fail_msg: "The LSD Snap is outdated. Set lsd_allow_legacy=true to explicitly accept the legacy package."
+  when: lsd_state == "present"
+
+- name: Ensure snapd is installed and running
+  ansible.builtin.include_role:
+    name: cookscodeinc.pkgs.snap
+
+- name: Manage LSD via Snap
+  community.general.snap:
+    name: "lsd"
+    channel: "latest/stable"
+    classic: false
+    state: "{{ lsd_state | default('present') }}"
