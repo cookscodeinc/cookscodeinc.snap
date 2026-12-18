@@ -34,7 +34,7 @@ jobs:
           import base64, json, os, re, sys, urllib.error, urllib.request
 
           API = "http://192.0.2.65:13300/api/v1/repos/" + os.environ["REPOSITORY"]
-          LOCAL_TO_GITHUB = {"user": "jcook3701", "cookscodeinc-local-agent": "cookscodeinc-bot"}
+          LOCAL_TO_GITHUB = {"user": "jcook3701", "cookscodeinc-local-agent": "cookscodeinc-bot", "cookscodeinc-forgejo-coordinator": "cookscodeinc-bot"}
           EMAIL_TO_GITHUB = {"jcook3701+github@gmail.com": "jcook3701", "cookscodeinc+github@gmail.com": "cookscodeinc-bot"}
           DEFAULT_ALLOWLIST = {"jcook3701", "cookscodeinc-bot"}
 
