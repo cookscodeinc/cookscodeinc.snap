@@ -127,7 +127,7 @@ jobs:
           # This branch must allow signature commits from GITHUB_TOKEN.
           branch: "cla-signatures"
           # Exact account names only; do not exempt arbitrary usernames containing "bot".
-          allowlist: "jcook3701,cookscodeinc-bot,github-actions[bot],dependabot[bot],cookscodeinc-forgejo-coordinator"
+          allowlist: "jcook3701,cookscodeinc-bot,github-actions[bot],dependabot[bot]"
           custom-pr-sign-comment: "I have read the cookscodeinc.snap CLA v2.0 and I hereby sign the CLA"
           create-file-commit-message: "chore(CLA): Create signature records."
           signed-commit-message: "chore(CLA): $contributorName has signed the CLA."
