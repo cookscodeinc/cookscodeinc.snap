@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: Copyright © 2026, Jared W. Cook
+# SPDX-License-Identifier: AGPL-3.0-or-later
+---
+argument_specs:
+  main:
+    short_description: "Manage yq."
+    options:
+      yq_state:
+        type: "str"
+        description: "Snap package state."
+        default: "present"
+        choices: ["present", "absent"]
+      yq_debug:
+        type: "bool"
+        description: "Display the requested Snap state."
+        default: false
