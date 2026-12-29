@@ -99,6 +99,5 @@ ehthumbs.db
 Thumbs.db
 
 # Local documentation build dependencies and temporary README workspace
-/vendor/*
-!/vendor/cspell-dictionary/
+/vendor/
 /docs/jekyll/tmp_readme/
