@@ -2,49 +2,6 @@
     "version": "0.2",
     "language": "en",
     "useGitignore": true,
-    "words": [
-        "antsibull",
-        "antsichaut",
-        "bumpversion",
-        "cla",
-        "ccla",
-        "cli",
-        "codespell",
-        "cookiecutter",
-        "cookiecutter_project_upgrader",
-        "dco",
-        "deptry",
-        "ehthumbs",
-        "endmacro",
-        "endraw",
-        "endset",
-        "flatpak",
-        "gitcliff",
-        "githubusercontent",
-        "icla",
-        "mkdirp",
-        "nameisok",
-        "nutrimatic",
-        "nutri-matic",
-        "pkg",
-        "pkgs",
-        "pipaudit",
-        "pip-audit",
-        "pyproject",
-        "pytest",
-        "pyupgrade",
-        "rpmnew",
-        "rustc",
-        "streetsidesoftware",
-        "tomllint",
-        "tsmerge",
-        "upgrader",
-        "venv",
-        "visualstudio",
-        "vsmarketplacebadge",
-        "yaml",
-        "yamlfixer"
-    ],
     "flagWords": [
         "hte"
     ],
@@ -66,5 +23,8 @@
         "rust",
         "softwareTerms",
         "typescript"
+    ],
+    "import": [
+        "./vendor/cspell-dictionary/cspell.json"
     ]
 }
