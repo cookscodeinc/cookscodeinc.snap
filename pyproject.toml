@@ -1,6 +1,6 @@
-# pyproject.toml for jcook3701.snap
+# pyproject.toml for cookscodeinc.snap
 #
-# SPDX-FileCopyrightText: Jared Cook
+# SPDX-FileCopyrightText: Jared W. Cook
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # This program is free software: you can redistribute it and/or modify
@@ -20,11 +20,11 @@ requires = ["setuptools>=80.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "jcook3701.snap"
+name = "cookscodeinc.snap"
 version = "1.0.0"
 description = "Ansible installer for snap packages."
 authors = [
-    { name="Jared Cook", email="jcook3701+github@gmail.com" }
+    { name="Jared W. Cook", email="contact@cookscodeinc.com" }
 ]
 readme = "./README.md"
 license = "AGPL-3.0-or-later"
@@ -44,9 +44,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/jcook3701/jcook3701.snap"
-Repository = "https://github.com/jcook3701/jcook3701.snap"
-Documentation = "https://github.com/jcook3701/jcook3701.snap/docs/jekyll"
+Homepage = "https://github.com/cookscodeinc/cookscodeinc.snap"
+Repository = "https://github.com/cookscodeinc/cookscodeinc.snap"
+Documentation = "https://github.com/cookscodeinc/cookscodeinc.snap/docs/jekyll"
 
 [project.optional-dependencies]
 dev = [
@@ -56,19 +56,20 @@ dev = [
   "galaxy-importer>=0.4",
 ]
 tools = [
+  "molecule==26.11.1",
+  "molecule-plugins[docker]>=26.8,<27",
   "antsibull-changelog>=0.34",
-  "antsichaut>=0.4",
   "bump-my-version>=1.2",
   "black>=25.11",
   "codespell>=2.4",
   "cookiecutter-project-upgrader>=1.3",
   "coverage>=7.12",
   "deptry>=0.24",
-  "djlint>=1.36",
+  "djlint==1.54.2",
   "json-lint-tools>=0.1",
   "jinja2-cli>=0.8",
   "jinja2-time>=0.2",
-  "mypy==1.9",
+  "mypy==2.4.1",
   "nameisok>=0.1",
   "nutri-matic>=0.1",
   "pip-audit>=2.10",
@@ -77,6 +78,7 @@ tools = [
   "pytest-ansible>=1.3",
   "pytest-cov>=7.0",
   "pytest-custom-exit-code>=0.3.0",
+  "pytest-xdist>=3.8",
   "ruff>=0.14.0",
   "tomllint>=0.3",
   "yamllint>=1.0",
@@ -88,7 +90,8 @@ docs = [
   "sphinx-markdown-builder>=0.6",
   "sphinx-autodoc-typehints>=3.5",
   "ansible-autodoc>=0.5",
-  "myst-parser>=0.18",
+  "myst-parser>=4.0",
+  "PyYAML>=6.0",
 ]
 # ====================================
 # Setuptools Configuration:
@@ -139,17 +142,21 @@ tag = false
 commit = false
 
 [[tool.bumpversion.files]]
+filename = "pyproject.toml"
+search = "\nversion = \"{current_version}\""
+replace = "\nversion = \"{new_version}\""
+[[tool.bumpversion.files]]
 filename = "galaxy.yml"
+search = 'version: "{current_version}"'
+replace = 'version: "{new_version}"'
 [[tool.bumpversion.files]]
 filename = "Makefile"
+search = 'VERSION := {current_version}'
+replace = 'VERSION := {new_version}'
 [[tool.bumpversion.files]]
-filename = "./docs/cookiecutter_input.json"
-[[tool.bumpversion.files]]
-filename = "./docs/jekyll/Makefile"
-[[tool.bumpversion.files]]
-filename = "./docs/jekyll/_config.yml"
-[[tool.bumpversion.files]]
-filename = "./docs/sphinx/conf.py"
+filename = "docs/cookiecutter_input.json"
+search = '"version": "{current_version}"'
+replace = '"version": "{new_version}"'
 # ====================================
 # Codespell Configuration:
 # ====================================
@@ -257,6 +264,11 @@ docstring-code-format = true
 python_version = "3.11"
 mypy_path = [
   "plugins",
+]
+exclude = [
+  '^collections/',
+  '^\.ansible/',
+  '\.egg-info/'
 ]
 namespace_packages = true
 strict = true
