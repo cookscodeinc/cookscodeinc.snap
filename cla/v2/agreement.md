@@ -2,7 +2,7 @@
 
 This agreement is adapted from, and differs from, the [Apache Software Foundation Individual Contributor License Agreement V2.2](https://www.apache.org/licenses/icla.pdf). It is an agreement with Cook's Code, Inc., not with the Apache Software Foundation.
 
-Thank you for your interest in __cookscodeinc.snap__, maintained by Cook's Code, Inc. (the "Project" for purposes of this Agreement). In this Agreement, references to the Project as a contracting party or license recipient mean Cook's Code, Inc. To clarify the intellectual property license granted with Contributions from any person or entity, the Project must have on file a signed Contributor License Agreement ("CLA") from each Contributor, indicating agreement with the license terms below. This agreement is for your protection as a Contributor as well as the protection of the Project and its users. It does not change your rights to use your own Contributions for any other purpose.
+Thank you for your interest in __cookscodeinc.snap__, maintained by Cook's Code, Inc. (the "Project" for purposes of this Agreement). In this Agreement, references to the Project as a contracting party or license recipient mean Cook's Code, Inc.. To clarify the intellectual property license granted with Contributions from any person or entity, the Project must have on file a signed Contributor License Agreement ("CLA") from each Contributor, indicating agreement with the license terms below. This agreement is for your protection as a Contributor as well as the protection of the Project and its users. It does not change your rights to use your own Contributions for any other purpose.
 
 You accept and agree to the following terms and conditions for Your Contributions (present and future) that you submit to the Project. In return, the Project shall not use Your Contributions in a way that is contrary to the public benefit. The Project may engage in commercial activities consistent with this Agreement and applicable law. Except for the license granted herein to the Project and recipients of software distributed by the Project, You reserve all right, title, and interest in and to Your Contributions.
 
@@ -49,8 +49,8 @@ The Project records electronic acceptance by GitHub account. See the
 [CLA Privacy Policy](https://github.com/cookscodeinc/cookscodeinc.snap/blob/main/cla/v2/privacy.md)
 for details of the public signature record.
 
-The [previous V1.0 agreement](https://github.com/cookscodeinc/cookscodeinc.snap/blob/be9964def7fe911d8c6f5dcf40daa30ca769dacb/docs/jekyll/_manual/developer-resources/cla.md)
-remains in repository history. Earlier signature records remain separate. Acceptance of V1.0 does not constitute acceptance of V2.0.
+Earlier agreements and signature records remain in repository history where
+applicable. Acceptance of V1.0 does not constitute acceptance of V2.0.
 Existing contributions and previously granted rights are not retroactively
 reassigned by this revision.
 
