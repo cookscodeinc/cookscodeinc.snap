@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: Copyright © 2026, Jared W. Cook
+# SPDX-License-Identifier: AGPL-3.0-or-later
+---
+- name: Display Htop Snap configuration
+  ansible.builtin.debug:
+    msg: "{{ htop_state }}"
+  when: htop_debug | bool
+
+- name: Ensure snapd is installed and running
+  ansible.builtin.include_role:
+    name: cookscodeinc.pkgs.snap
+
+- name: Install Htop via Snap
+  community.general.snap:
+    name: htop
+    classic: true
+    state: "{{ htop_state | default('present') }}"
